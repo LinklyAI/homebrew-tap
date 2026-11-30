@@ -2,25 +2,25 @@ class Linkly < Formula
   desc "CLI for Linkly AI - search your local documents from the terminal"
   homepage "https://linkly.ai"
   license "Apache-2.0"
-  version "1.2.1"
+  version "1.3.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://updater.linkly.ai/cli/v1.2.1/linkly-aarch64-apple-darwin.tar.gz"
-      sha256 "bd431f2a6587ee5cb779d61775be6851a060efd2f0275431e276623e34e8ff5a"
+      url "https://updater.linkly.ai/cli/v1.3.0/linkly-aarch64-apple-darwin.tar.gz"
+      sha256 "c86370e32036c525cd4e67c3f71d54546cf5e275ee6f3368cf9d04a9bcf5d68a"
     else
-      url "https://updater.linkly.ai/cli/v1.2.1/linkly-x86_64-apple-darwin.tar.gz"
-      sha256 "fcf0fe564a0d62fcd10bf170159e90d879b1eace8dbe670cea584616bda463c6"
+      url "https://updater.linkly.ai/cli/v1.3.0/linkly-x86_64-apple-darwin.tar.gz"
+      sha256 "74772bcdc52435304c9c9c139d38d194fd7c653eb9e00985f9df8cc46e68a105"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://updater.linkly.ai/cli/v1.2.1/linkly-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f857d3bec08d228e3c3d65ac909383114ca804ef01a7471e09522467264cf500"
+      url "https://updater.linkly.ai/cli/v1.3.0/linkly-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "aacfcbae3ce5a1090d91f6020b3b020a87693d944f0a913ef2c5ae42d071c55f"
     else
-      url "https://updater.linkly.ai/cli/v1.2.1/linkly-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cbe546183a8231a6bb23a4d5003ddaf7b83b2d14e9760edc41c64658bd8f5827"
+      url "https://updater.linkly.ai/cli/v1.3.0/linkly-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "62b98d37bbb3b9eee1d3daae73dd99a3af3c68dbfd1b686664f4ceb8efbee9aa"
     end
   end
 
